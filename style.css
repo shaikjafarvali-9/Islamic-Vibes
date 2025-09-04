@@ -67,7 +67,6 @@ body{
 
 button:hover{
     color: springgreen;
-    background-color: darkred;
     transition: 0.3s ease;
 }
 .w-100{
@@ -118,4 +117,7 @@ button:hover{
     padding-top: 10px;
 }
 
-
+.col{
+    padding-left: 50px;
+    padding-top: 25px;
+}
